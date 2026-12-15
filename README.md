@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<img width="1920" height="1079" alt="screenshot-2026-12-09_19-01-27-foot" src="https://github.com/user-attachments/assets/ced1d8e0-1612-491b-abbe-fe26203a3300" />
-
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
