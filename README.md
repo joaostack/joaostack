@@ -54,7 +54,7 @@
       My personal AI agent running on <b>OpenClaw Gateway</b> self-hosted.
       <br/><br/>
       <table align="center" style="font-size: 12px;">
-        <tr><td><b>Model</b></td><td>NVIDIA Nemotron-3-Ultra-550B</td></tr>
+        <tr><td><b>Model</b></td><td>9router</td></tr>
         <tr><td><b>Runtime</b></td><td>Linux 7.3.8 · Node 26.15.0</td></tr>
         <tr><td><b>Workspace</b></td><td><code>~/.openclaw/workspace</code> (git)</td></tr>
         <tr><td><b>Persona</b></td><td>Punk hacker · Cyberpunk · PT-BR</td></tr>
