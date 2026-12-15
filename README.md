@@ -149,38 +149,6 @@
 
 <div align="center">
 
-<b>◆ &nbsp;TECH STACK&nbsp; ◆</b>
-
-<br/><br/>
-
-<table align="center">
-  <tr>
-    <td align="center"><b>Languages</b></td>
-    <td align="center"><b>Runtime & Infra</b></td>
-    <td align="center"><b>AI & Tools</b></td>
-  </tr>
-  <tr>
-    <td align="center">
-      Go · C# · Rust · Python<br/>
-      TypeScript · Shell · SQL
-    </td>
-    <td align="center">
-      Linux · Docker · Kubernetes<br/>
-      systemd · Nginx · WireGuard
-    </td>
-    <td align="center">
-      OpenClaw · Nemotron-3-Ultra<br/>
-      Local LLMs · RAG · Vector DBs
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<br/>
-
-<div align="center">
-
 <b>◆ &nbsp;CONTRIBUTIONS&nbsp; ◆</b>
 
 <br/><br/>
