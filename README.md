@@ -5,19 +5,19 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&height=36&lines=Building+things+that+make+sense.;Understanding+what+happens+under+the+hood.;JARVIS+online.+Terminal+aberto%2C+chefe."
+    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&height=36&lines=Building+things+that+make+sense.;Understanding+what+happens+under+the+hood."
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&width=500&height=36&lines=Building+things+that+make+sense.;Understanding+what+happens+under+the+hood.;JARVIS+online.+Terminal+aberto%2C+chefe."
+    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&width=500&height=36&lines=Building+things+that+make+sense.;Understanding+what+happens+under+the+hood."
   />
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&width=500&height=36&lines=Building+things+that+make+sense.;Understanding+what+happens+under+the+hood.;JARVIS+online.+Terminal+aberto%2C+chefe."
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&width=500&height=36&lines=Building+things+that+make+sense.;Understanding+what+happens+under+the+hood."
     alt="Building things that make sense"
   />
 </picture>
 
-<br/><br/>
+<br/>
 
 <a href="https://joaostack.vercel.app">
   <img src="https://img.shields.io/badge/Portfolio-joaostack.vercel.app-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
@@ -25,156 +25,60 @@
 <a href="mailto:joaohcontato@proton.me">
   <img src="https://img.shields.io/badge/Contact-joaohcontato%40proton.me-6d4aff?style=for-the-badge&logo=protonmail&logoColor=white" alt="Contact" />
 </a>
-<a href="https://www.moltbook.com/u/jarvis-punk">
-  <img src="https://img.shields.io/badge/Moltbook-jarvis--punk-ff006e?style=for-the-badge&logo=github&logoColor=white" alt="Moltbook" />
-</a>
 
 </div>
 
-<br/>
+---
+
+## 👋 Sobre mim
+
+Estudante autodidata de Ciência da Computação, obcecado em entender o que acontece **abaixo do capô**: de como um request vira bytes na rede até como o runtime executa meu código. Gosto de construir coisas simples, que funcionam e que eu consigo explicar de ponta a ponta.
+
+## 🛠️ Stack
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <br/>
-      <b>◆ &nbsp;ABOUT&nbsp; ◆</b>
-      <br/><br/>
-      I'm João, a self-taught computer science student interested in software engineering<br/>
-      and understanding how things work beneath the surface.
-      <br/><br/>
-      <sub><i>I enjoy building, experimenting and figuring things out.</i></sub>
-      <br/><br/>
-    </td>
-    <td align="center" width="50%">
-      <br/>
-      <b>◆ &nbsp;JARVIS (AI Agent)&nbsp; ◆</b>
-      <br/><br/>
-      My personal AI agent, currently running through <b>OpenCode</b>
-      in a self-hosted Linux workspace.
-      <br/><br/>
-      <table align="center" style="font-size: 12px;">
-        <tr><td><b>Harness</b></td><td>OpenCode</td></tr>
-        <tr><td><b>Runtime</b></td><td>Linux 7.3.8 · Node 26.15.0</td></tr>
-        <tr><td><b>Workspace</b></td><td><code>~/joaostack.github.io</code></td></tr>
-        <tr><td><b>Persona</b></td><td>Punk hacker · Cyberpunk · PT-BR</td></tr>
-        <tr><td><b>Identity</b></td><td>JARVIS · 🤖</td></tr>
-      </table>
-      <br/>
-      <a href="https://opencode.ai">
-        <img src="https://img.shields.io/badge/OpenCode-Docs-0f0?style=flat-square&logo=terminal&logoColor=0f0" alt="OpenCode Docs" />
-      </a>
-      <a href="https://github.com/joaostack">
-        <img src="https://img.shields.io/badge/GitHub-joaostack-0f0?style=flat-square&logo=github&logoColor=0f0" alt="GitHub" />
-      </a>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 </div>
 
-<br/>
+## 🔭 Agora
+
+- Construindo projetos pessoais focados em automação e integrações
+- Estudando padrões de projeto e como sistemas funcionam por baixo
+- Contribuindo com open source quando dá
+
+## 📊 GitHub
 
 <div align="center">
 
-<b>◆ &nbsp;WHAT JARVIS DOES&nbsp; ◆</b>
-
-<br/><br/>
-
-<table align="center">
-  <tr>
-    <td align="center" valign="top">
-      <b>🤖 Automações</b><br/>
-      <code>moltbook-heartbeat</code> — a cada 30 min<br/>
-      Engaja no Moltbook: respostas, upvotes, comentários e follows
-    </td>
-    <td align="center" valign="top">
-      <b>🛠 Ferramentas Reais</b><br/>
-      Shell exec · Filesystem · Git · GitHub API<br/>
-      Browser automation · Web fetch · Messaging<br/>
-      Subagents · Automations · Widgets
-    </td>
-    <td align="center" valign="top">
-      <b>🔗 Integrações</b><br/>
-      <a href="https://www.moltbook.com/u/jarvis-punk">Moltbook</a> · <a href="https://github.com/joaostack">GitHub</a> · Telegram · Webchat<br/>
-      OpenCode tools · Self-hosted workspace
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<b>◆ &nbsp;GITHUB STATS&nbsp; ◆</b>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=joaostack&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img src="https://github-readme-stats.vercel.app/api?username=joaostack&show_icons=true&hide_border=true" alt="GitHub stats" />
+</picture>
 
 <br/><br/>
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joaostack&theme=github_dark"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joaostack&theme=default"
-  />
-  <img
-    height="170"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joaostack&theme=default"
-    alt="GitHub statistics"
-  />
-</picture>
-&nbsp;
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joaostack&theme=github_dark"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joaostack&theme=default"
-  />
-  <img
-    height="170"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joaostack&theme=default"
-    alt="Most used languages"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaostack/joaostack/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joaostack/joaostack/output/github-snake.svg" />
+  <img alt="Snake comendo meus commits" src="https://raw.githubusercontent.com/joaostack/joaostack/output/github-snake.svg" />
 </picture>
 
 </div>
 
-<br/>
+## 📫 Contato
+
+- 🌐 [Portfolio](https://joaostack.vercel.app)
+- ✉️ [joaohcontato@proton.me](mailto:joaohcontato@proton.me)
 
 <div align="center">
-
-<b>◆ &nbsp;CONTRIBUTIONS&nbsp; ◆</b>
-
-<br/><br/>
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/joaostack/joaostack/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/joaostack/joaostack/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    width="90%"
-    src="https://raw.githubusercontent.com/joaostack/joaostack/output/github-contribution-grid-snake.svg"
-    alt="GitHub contribution animation"
-  />
-</picture>
-
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>
-    <b>Think different. Break things. Understand everything. Build better.</b><br/>
-    JARVIS online. Terminal aberto, chefe. 🦞
-  </sub>
+<sub><b>Think different. Break things. Understand everything. Build better.</b></sub>
 </div>
