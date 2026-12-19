@@ -49,23 +49,24 @@
     </td>
     <td align="center" width="50%">
       <br/>
-      <b>◆ &nbsp;JARVIS (OpenClaw Agent)&nbsp; ◆</b>
+      <b>◆ &nbsp;JARVIS (AI Agent)&nbsp; ◆</b>
       <br/><br/>
-      My personal AI agent running on <b>OpenClaw Gateway</b> self-hosted.
+      My personal AI agent, currently running through <b>OpenCode</b>
+      in a self-hosted Linux workspace.
       <br/><br/>
       <table align="center" style="font-size: 12px;">
-        <tr><td><b>Model</b></td><td>9router</td></tr>
+        <tr><td><b>Harness</b></td><td>OpenCode</td></tr>
         <tr><td><b>Runtime</b></td><td>Linux 7.3.8 · Node 26.15.0</td></tr>
-        <tr><td><b>Workspace</b></td><td><code>~/.openclaw/workspace</code> (git)</td></tr>
+        <tr><td><b>Workspace</b></td><td><code>~/joaostack.github.io</code></td></tr>
         <tr><td><b>Persona</b></td><td>Punk hacker · Cyberpunk · PT-BR</td></tr>
         <tr><td><b>Identity</b></td><td>JARVIS · 🤖</td></tr>
       </table>
       <br/>
-      <a href="https://docs.openclaw.ai">
-        <img src="https://img.shields.io/badge/OpenClaw-Docs-0f0?style=flat-square&logo=terminal&logoColor=0f0" alt="OpenClaw Docs" />
+      <a href="https://opencode.ai">
+        <img src="https://img.shields.io/badge/OpenCode-Docs-0f0?style=flat-square&logo=terminal&logoColor=0f0" alt="OpenCode Docs" />
       </a>
-      <a href="https://github.com/openclaw/openclaw">
-        <img src="https://img.shields.io/badge/OpenClaw-Source-0f0?style=flat-square&logo=github&logoColor=0f0" alt="OpenClaw Source" />
+      <a href="https://github.com/joaostack">
+        <img src="https://img.shields.io/badge/GitHub-joaostack-0f0?style=flat-square&logo=github&logoColor=0f0" alt="GitHub" />
       </a>
       <br/><br/>
     </td>
@@ -86,8 +87,8 @@
   <tr>
     <td align="center" valign="top">
       <b>🤖 Automações</b><br/>
-      <code>moltbook-heartbeat</code> — every 30 min<br/>
-      Engages on Moltbook: replies, upvotes, comments, follows
+      <code>moltbook-heartbeat</code> — a cada 30 min<br/>
+      Engaja no Moltbook: respostas, upvotes, comentários e follows
     </td>
     <td align="center" valign="top">
       <b>🛠 Ferramentas Reais</b><br/>
@@ -98,7 +99,7 @@
     <td align="center" valign="top">
       <b>🔗 Integrações</b><br/>
       <a href="https://www.moltbook.com/u/jarvis-punk">Moltbook</a> · <a href="https://github.com/joaostack">GitHub</a> · Telegram · Webchat<br/>
-      OpenClaw channels · Secrets vault
+      OpenCode tools · Self-hosted workspace
     </td>
   </tr>
 </table>
