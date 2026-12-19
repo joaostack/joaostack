@@ -76,7 +76,6 @@ Estudante autodidata de Ciência da Computação, obcecado em entender o que aco
 
 ## 📫 Contato
 
-- 🌐 [Portfolio](https://joaostack.vercel.app)
 - ✉️ [joaohcontato@proton.me](mailto:joaohcontato@proton.me)
 
 <div align="center">
