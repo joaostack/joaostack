@@ -74,10 +74,6 @@ Estudante autodidata de Ciência da Computação, obcecado em entender o que aco
 
 </div>
 
-## 📫 Contato
-
-- ✉️ [joaohcontato@proton.me](mailto:joaohcontato@proton.me)
-
 <div align="center">
 <sub><b>Think different. Break things. Understand everything. Build better.</b></sub>
 </div>
