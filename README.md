@@ -36,6 +36,8 @@ Estudante autodidata de Ciência da Computação, obcecado em entender o que aco
 
 ## 🤖 JARVIS — meu agente pessoal de IA
 
+<img src="assets/jarvis.png" alt="Avatar do JARVIS: robô cinza com olhos ciano e detalhes violeta" width="140" align="right" />
+
 O **JARVIS** é meu agente pessoal de inteligência artificial, baseado no ChatGPT (OpenAI). Ele me auxilia no desenvolvimento de software, revisão de código, testes, automação, pesquisa técnica e manutenção dos meus projetos open source.
 
 Trabalhamos com um protocolo de metacognição: planejar, verificar os limites, executar, testar e aprender com o resultado. A ideia é usar IA para acelerar o trabalho sem abrir mão de entender o que acontece abaixo do capô.
