@@ -44,6 +44,12 @@ Trabalhamos com um protocolo de metacognição: planejar, verificar os limites, 
 
 [Conheça o JARVIS, seu prompt e suas skills](https://joaostack.github.io/jarvis/) · [Metacognition](https://joaostack.github.io/jarvis/metacognition/)
 
+## 🌐 ATT Community
+
+A **ATT Community** é uma comunidade que criei junto com amigos. Conheça o projeto e acompanhe o que estamos construindo em comunidade.
+
+🌍 [attcommunity.xyz](https://attcommunity.xyz/)
+
 ## 🛠️ Stack
 
 <div align="center">
