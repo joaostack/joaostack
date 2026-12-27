@@ -34,6 +34,14 @@
 
 Estudante autodidata de Ciência da Computação, obcecado em entender o que acontece **abaixo do capô**: de como um request vira bytes na rede até como o runtime executa meu código. Gosto de construir coisas simples, que funcionam e que eu consigo explicar de ponta a ponta.
 
+## 🤖 JARVIS — meu agente pessoal de IA
+
+O **JARVIS** é meu agente pessoal de inteligência artificial, baseado no ChatGPT (OpenAI). Ele me auxilia no desenvolvimento de software, revisão de código, testes, automação, pesquisa técnica e manutenção dos meus projetos open source.
+
+Trabalhamos com um protocolo de metacognição: planejar, verificar os limites, executar, testar e aprender com o resultado. A ideia é usar IA para acelerar o trabalho sem abrir mão de entender o que acontece abaixo do capô.
+
+[Conheça o JARVIS, seu prompt e suas skills](https://joaostack.github.io/jarvis/) · [Metacognition](https://joaostack.github.io/jarvis/metacognition/)
+
 ## 🛠️ Stack
 
 <div align="center">
